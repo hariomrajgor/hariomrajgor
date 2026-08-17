@@ -41,25 +41,6 @@ This GitHub profile is where I share my **data analytics projects, SQL practice,
 
 ---
 
-## 📂 Featured Projects
-
-### 🛒 Retail Sales Analysis – SQL
-Analyzed retail sales data using **PostgreSQL** to identify sales trends, customer behavior, product performance, and key business insights.
-
-### 🎬 Netflix Movies & TV Shows Analysis – SQL
-Used SQL to explore the Netflix dataset and answer business-oriented questions related to content, genres, ratings, countries, and release trends.
-
-### 🌸 Ferns & Petals Sales Analysis – Power BI
-Built an interactive Power BI dashboard to analyze revenue, orders, product performance, customer spending, and sales trends.
-
-### 🚗 Road Accident Dashboard – Excel
-Created an interactive dashboard to analyze accident trends and key performance indicators, helping transform raw accident data into an easy-to-understand visual report.
-
-### 🧠 SQL Practice
-Completed **70+ SQL practice questions** covering Easy, Medium, and Hard difficulty levels to strengthen querying, joins, aggregations, subqueries, window functions, and analytical thinking.
-
----
-
 ## 📈 What I'm Currently Learning
 
 - Advanced SQL & PostgreSQL
