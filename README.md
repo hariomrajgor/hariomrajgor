@@ -63,7 +63,7 @@ My goal is to combine my **professional experience, analytical mindset, and data
 
 I'm always open to connecting with fellow data professionals, recruiters, and people interested in analytics.
 
-- 💼 **LinkedIn:** [Add your LinkedIn profile here](https://www.linkedin.com/in/hariomrajgor/)
+- 💼 **LinkedIn:** [Hariom Rajgor](https://www.linkedin.com/in/hariomrajgor/)
 - 🐙 **GitHub:** [Hariom Rajgor](https://github.com/hariomrajgor)
 - 📫 How to reach me **hariomrajgor00015@gmail.com**
 
